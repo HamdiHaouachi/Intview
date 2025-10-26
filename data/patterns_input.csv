@@ -1,0 +1,5 @@
+id,name,patternFile,called
+1,myPattern,src/patterns/Functional.pat,true
+2,myPattern,src/patterns/Other.pat,false
+3,anotherPattern,src/patterns/Functional.pat,true
+4,skipPattern,src/patterns/Skip.pat,false
